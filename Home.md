@@ -2,7 +2,7 @@
 
 -   -  **Mentor (Μέντωρ)** : MCU de contrôle et sécurité du P.A., se connecte à Alexandrie (mais pas à Alexi2C). Mentor est chargé de contrôler la tension, température, courant, puissance directe et réfléchie, ventilation de l'amplificateur de puissance. C'est un développement de ON7EQ. Format 5x10cm
 
-  N.B. : Le pcb Mentor a été dessiné il y a près de 10 ans. Depuis, Kjell Karlsen LA2NI et Laurence Barker G8NJJ, ont développé une chaine d'amplification utilisant des transistors de puissance LDMoS, chaîne qui bien sur, possède sa propre  ["protection board"](https://github.com/F6ITU/K_PA_Protec)
+  *N.B. : Le pcb Mentor a été dessiné il y a près de 10 ans. Depuis, Kjell Karlsen LA2NI et Laurence Barker G8NJJ, ont développé une chaine d'amplification utilisant des transistors de puissance LDMoS, chaîne qui bien sur, possède sa propre  ["protection board"](https://github.com/F6ITU/K_PA_Protec)*
    
 
 [![](https://wiki.electrolab.fr/images/thumb/7/70/Mentor_axono_tof.JPG/300px-Mentor_axono_tof.JPG)](https://wiki.electrolab.fr/File:Mentor_axono_tof.JPG)
@@ -123,5 +123,4 @@ Lorsque l'amplificateur est extérieur au boitier contenant le SDR et l'ensemble
 **Utilisations annexes**
 
 Mentor n'est pas nécessairement lié à l'ensemble Alexiares/Alexandrie. Il peut être intégré dans tout projet d'amplificateur de puissance à transistor. Il est compatible avec la carte de contrôle SSPA de W6PQL. Avec une carte capteur telle que Telemaque, elle peut également superviser un ampli EB104.RU.
-
 
