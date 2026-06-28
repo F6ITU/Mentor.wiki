@@ -1,9 +1,10 @@
-# **Mentor**
+### **Mentor**
 
 -   -  **Mentor (Μέντωρ)** : MCU de contrôle et sécurité du P.A., se connecte à Alexandrie (mais pas à Alexi2C). Mentor est chargé de contrôler la tension, température, courant, puissance directe et réfléchie, ventilation de l'amplificateur de puissance. C'est un développement de ON7EQ. Format 5x10cm
 
-  *N.B. : Le pcb Mentor a été dessiné il y a près de 10 ans. Depuis, Kjell Karlsen LA2NI et Laurence Barker G8NJJ, ont développé une chaine d'amplification utilisant des transistors de puissance LDMoS, chaîne qui bien sur, possède sa propre  ["protection board"](https://github.com/F6ITU/K_PA_Protec)*
-   
+  
+
+  
 
 [![](https://wiki.electrolab.fr/images/thumb/7/70/Mentor_axono_tof.JPG/300px-Mentor_axono_tof.JPG)](https://wiki.electrolab.fr/File:Mentor_axono_tof.JPG)
 
@@ -36,12 +37,14 @@ Mentor est le fruit du travail d’ON7EQ. La description complète du circuit es
 
 Le code originel est disponible  [sur ce même site](http://www.qsl.net/on7eq/arduino_sketch/SSPA_V08.pde), et une version modifiée par John Melton G0ORX est régulièrement mise à jour dans la section « download » d’Apache Labs, sous la dénomination  [8000DLE FRONT PANEL LCD Firmware](https://apache-labs.com/instant-downloads.html)
 
+Ledit site ayant subit quelques aléas, l'intégralité des différentes versions de firmware est hébergée sur le [github du TAPR](https://github.com/TAPR/OpenHPSDR-8000DLE_LCD_Firmware).
+
    Il existe deux versions de la carte Mentor : 
    - La V2.0 est destinée aux utilisateurs de SDR série OpenHPSDR version "open" ou "Apache Labs"
    - La V3.0 est à usage général, plus particulièrement adaptée aux utilisateurs de carte de contrôle W6PQL. Cette version ajoute la mesure et le contrôle
      des rails 12 et 24V qui ne sont pas nécessaires dans la version "Hermes et dérivés" 
 
-De manière lapidaire, une série de capteurs situés l'amplificateur linéaire lui-même (température, courant, tension...-ou toute autre extension, telle que la  [carte de contrôle de W6PQL](http://www.w6pql.com/amplifier_control_board.htm)  - mesure la tension et courant d’alimentation, la puissance du signal HF direct et réfléchi ainsi que la température de n’importe quel amplificateur de puissance. Ces informations se présentent sous la forme de tensions variables selon l’état de la mesure, situées entre 0 et 5V (0 et 3V pour ce qui concerne la mesure de puissance).
+De manière lapidaire, une série de capteurs situés sur la carte  **Telemaque**  -ou toute autre extension, telle que la  [carte de contrôle de W6PQL](http://www.w6pql.com/amplifier_control_board.htm)  - mesure la tension et courant d’alimentation, la puissance du signal HF direct et réfléchi ainsi que la température de n’importe quel amplificateur de puissance. Ces informations se présentent sous la forme de tensions variables selon l’état de la mesure, situées entre 0 et 5V (0 et 3V pour ce qui concerne la mesure de puissance).
 
 Le travail de Mentor consiste principalement à mesurer ces tensions et vérifier qu’elles restent dans les limites des points de consigne définis par l’utilisateur -quelques notions de lecture et de modification de code Arduino sont donc nécessaires pour « customiser » le programme. En cas de dépassement d’une cote d’alerte, le relais de contrôle du « push to talk » (signal « TX_RX_RLY » provenant du connecteur J4 d’Alexandrie et allant vers l’amplificateur) s’ouvre immédiatement et interdit toute émission par coupure de la tension de Bias, afin de protéger les transistors du final.
 
@@ -123,4 +126,3 @@ Lorsque l'amplificateur est extérieur au boitier contenant le SDR et l'ensemble
 **Utilisations annexes**
 
 Mentor n'est pas nécessairement lié à l'ensemble Alexiares/Alexandrie. Il peut être intégré dans tout projet d'amplificateur de puissance à transistor. Il est compatible avec la carte de contrôle SSPA de W6PQL. Avec une carte capteur telle que Telemaque, elle peut également superviser un ampli EB104.RU.
-
